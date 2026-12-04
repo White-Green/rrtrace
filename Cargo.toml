@@ -27,4 +27,4 @@ windows-sys = { features = [
   "Win32_Foundation",
   "Win32_System_Diagnostics_Debug",
   "Win32_System_Memory",
-], version = "0.61.2" }
+], version = "0.101.0" }
