@@ -69,8 +69,8 @@ enum ThreadId {
 
 #[derive(Debug, Clone, Default)]
 struct StackState {
-    unmarked_returns: SmallVec<[u64; 2]>,
-    stack: SmallVec<[u64; 16]>,
+    unmarked_returns: SmallVec<u64, 2>,
+    stack: SmallVec<u64, 16>,
     exited: bool,
 }
 
